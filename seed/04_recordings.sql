@@ -33,7 +33,7 @@ JOIN lab.device      AS d  ON d.device_id = sd.device_id AND d.kind::text = r.ki
 WHERE s.status = 'completed';
 
 -- Recordings. Each trial takes 12 s (about 6 s of effort and rest), plus 4 s of lead-in. A recording
--- is "pending" review for two weeks, then passes (88%), is flagged (7%) or is rejected (3%).
+-- is "pending" review for two weeks, then passes (88%), is flagged (7%) or is rejected (5%).
 INSERT INTO lab.recording (session_id, device_id, modality, block_no, sampling_rate_hz, n_channels,
                            recorded_at, duration_s, size_bytes, sha256, storage_uri, qc)
 SELECT rp.session_id, rp.device_id, rp.modality, rp.block_no, rp.rate_hz, rp.n_channels,
