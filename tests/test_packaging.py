@@ -42,7 +42,7 @@ def test_the_readme_describes_the_compose_file() -> None:
 def test_the_ci_workflow_runs_what_the_readme_says() -> None:
     workflow = text(".github/workflows/ci.yml")
     assert re.search(r"^\s+image: postgres:16$", workflow, re.MULTILINE)
-    assert re.search(r'python-version: \["3\.10", "3\.13"\]', workflow)
+    assert re.search(r'python-version: \["3\.10", "3\.13", "3\.14"\]', workflow)
     assert re.findall(r"^\s+runs-on: (\S+)$", workflow, re.MULTILINE) == ["ubuntu-latest"]
     assert re.search(r"^\s+LABTRACK_TEST_DSN: postgresql://\S+$", workflow, re.MULTILINE)
     steps = re.findall(r"^\s+run: (.+)$", workflow, re.MULTILINE)

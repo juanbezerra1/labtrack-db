@@ -430,7 +430,7 @@ CSV, o dicionário de dados, a linha de comando e este README: o diagrama, as ta
 cada bloco `$ labtrack ...` são comparados com o que o banco e a ferramenta realmente dizem.
 
 O [`.github/workflows/ci.yml`](.github/workflows/ci.yml) roda `ruff` (lint e verificação de formato), `mypy` (estrito) e
-`pytest` contra um serviço `postgres:16` em Python 3.10 e 3.13.
+`pytest` contra um serviço `postgres:16` em Python 3.10, 3.13 e 3.14.
 
 ## Linha de comando
 
