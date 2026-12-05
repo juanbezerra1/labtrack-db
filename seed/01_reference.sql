@@ -66,7 +66,7 @@ CROSS JOIN (SELECT
     ARRAY['Ana','Bruno','Carla','Diego','Elisa','Fabio','Gabriela','Hugo','Isabel','Jorge',
           'Karen','Lucas','Marina','Nelson','Olivia','Paulo','Quiteria','Rafael','Sofia','Thiago'] AS first,
     ARRAY['Almeida','Barbosa','Carvalho','Dias','Esteves','Ferraz','Gomes','Horta','Ibrahim','Jardim',
-          'Klein','Lima','Moraes','Nogueira','Oliveira','Pires','Queiroz','Ramos','Silva','Teixeira',
+          'Klein','Lima','Moraes','Nogueira','Ortega','Pires','Queiroz','Ramos','Silva','Teixeira',
           'Uchoa','Viana','Xavier','Zanetti'] AS last) AS n
 ORDER BY r.i;
 
